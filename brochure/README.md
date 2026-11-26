@@ -51,8 +51,12 @@ with no tech background can follow along. They work on a screen in a meeting or 
 - `Sparta-Labs-Retail-Store-Suite-Demo.pdf`: fashion and footwear stores (16 slides). Shopify store and
   custom theme, Shopify sync with the shop floor, shopping app, loyalty and next-visit coupons, new arrival
   alerts, billing counter, size and colour inventory, customer CRM, sales analytics, add-ons.
+- `Sparta-Labs-Clinic-Suite-Demo.pdf`: clinics and doctors (17 slides). Phone camera scan of bills and old
+  prescriptions, smart billing, consultation fee validity (e.g. ₹500 valid 10 days), AI patient brief before each
+  visit, patient app and health record, appointments and token queue, voice prescription in the patient's
+  language, WhatsApp care reminders, clinic dashboard, more ideas, safety and privacy, rollout.
 
-The sample brands inside the screens (Kaapi & Co., Stride & Thread) are made up, and all numbers are samples.
+The sample brands inside the screens (Kaapi & Co., Stride & Thread, Sunrise Family Clinic) are made up, and all numbers are samples.
 
 Sources live in `source/demos/`: one `<deck>.src.html` per deck, plus `demo.css` and `demo.js` shared by
 all of them (slide layout, device frames, and the numbered callouts, placed from `data-cb` attributes).

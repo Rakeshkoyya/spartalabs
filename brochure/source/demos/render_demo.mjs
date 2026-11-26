@@ -5,6 +5,7 @@ import { readdirSync } from 'node:fs';
 const PDFS = {
   cafe: 'Sparta-Labs-Cafe-Restaurant-Suite-Demo.pdf',
   retail: 'Sparta-Labs-Retail-Store-Suite-Demo.pdf',
+  clinic: 'Sparta-Labs-Clinic-Suite-Demo.pdf',
 };
 const args = process.argv.slice(2);
 const pi = args.indexOf('--png');
