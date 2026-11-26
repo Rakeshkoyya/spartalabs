@@ -25,6 +25,8 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
   --k-mut:#5F7A7B;
   --k-on-ink:#BFEDE3; --k-card-line:#E3EEEC; --k-shadow:rgba(14,58,59,.32);
 }
+.cover .mods{gap:8px;width:730px}
+.cover .mods > span{padding:7px 13px;font-size:13.5px}
 .rb{display:flex;justify-content:space-between;align-items:center}
 .lbl{font-size:10px;font-weight:700;color:var(--k-mut);letter-spacing:.1em;text-transform:uppercase}
 .mut{color:var(--k-mut)}
@@ -64,10 +66,10 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
 .pb .nxt p{font-size:13.5px;color:var(--on-dark-2);line-height:1.5}
 .pb .nxt .m{display:inline-block;margin-top:10px;font-size:11px;font-weight:600;color:var(--cyan);border:1px solid rgba(25,190,255,.35);border-radius:999px;padding:2px 9px}
 /* ten module overview */
-.ov .grid10{position:absolute;left:64px;right:64px;top:300px;display:grid;grid-template-columns:repeat(5,1fr);gap:16px}
-.ov .grid10 .t{min-height:226px;padding:20px 20px 18px}
-.ov .grid10 .t h3{font-size:18.5px}
-.ov .grid10 .t p{font-size:13px}
+.ov .grid10{position:absolute;left:64px;right:64px;top:300px;display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.ov .grid10 .t{min-height:236px;padding:18px 16px 16px}
+.ov .grid10 .t h3{font-size:17px}
+.ov .grid10 .t p{font-size:12.5px}
 .ov .t.dk{background:var(--n900);border-color:var(--n800);color:var(--on-dark)}
 .ov .t.dk h3{color:#fff}.ov .t.dk p{color:var(--on-dark-2)}
 .ov .t.dk .who span{background:rgba(255,255,255,.08);color:var(--cyan)}
@@ -110,10 +112,10 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
   <div class="hero">
     <div class="kicker" style="margin-bottom:22px">Software for clinics &amp; doctors</div>
     <h1>Every patient, <em>remembered</em> before they walk in.</h1>
-    <p class="sub">A walk-through of the screens your reception, your doctors and your patients would use every day. Scan old paper, bill in seconds, track fee validity, and get an AI briefing on each patient before the consultation starts.</p>
+    <p class="sub">The screens your reception, pharmacy, doctors and patients would use every day, with an AI briefing on each patient before the consultation starts.</p>
   </div>
   <div class="mods">
-    <span>{{i:scan}}Phone scan</span><span>{{i:receipt}}Smart billing</span><span>{{i:hourglass-medium}}Fee validity</span><span>{{i:sparkle}}AI patient brief</span><span>{{i:device-mobile}}Patient app</span><span>{{i:calendar-check}}Appointments &amp; queue</span><span>{{i:microphone}}Voice prescription</span><span>{{i:whatsapp-logo}}WhatsApp care</span><span>{{i:chart-line-up}}Clinic dashboard</span>
+    <span>{{i:scan}}Phone scan</span><span>{{i:receipt}}Smart billing</span><span>{{i:hourglass-medium}}Fee validity</span><span>{{i:sparkle}}AI patient brief</span><span>{{i:device-mobile}}Patient app</span><span>{{i:calendar-check}}Appointments &amp; queue</span><span>{{i:microphone}}Voice prescription</span><span>{{i:whatsapp-logo}}WhatsApp care</span><span>{{i:chart-line-up}}Clinic dashboard</span><span>{{i:pill}}Pharmacy &amp; stock</span><span>{{i:users-three}}Staff management</span>
   </div>
   <div class="devs">
     <!-- tablet: AI brief teaser -->
@@ -199,7 +201,7 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
 <section class="slide ov">
   <div style="position:absolute;left:64px;top:60px">
     <div class="kicker">What's inside</div>
-    <h2 style="margin-top:14px">Nine modules. <span>One patient record behind all of them.</span></h2>
+    <h2 style="margin-top:14px">Eleven modules. <span>One patient record behind all of them.</span></h2>
     <p class="lead">Each module is useful on its own. Together they share the same patient file, so a bill at the front desk, a prescription in the room and a reminder on WhatsApp all land in the same history.</p>
   </div>
   <div class="grid10">
@@ -212,7 +214,9 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
     <div class="t"><div class="row">{{box:microphone}}<span class="no">07</span></div><h3>Voice prescription</h3><p>The doctor speaks, a clean prescription is drafted, printed in the patient's language.</p><div class="who"><span>Doctor</span></div></div>
     <div class="t"><div class="row">{{box:whatsapp-logo}}<span class="no">08</span></div><h3>WhatsApp care</h3><p>Medicine reminders, test due dates, report ready alerts and home readings.</p><div class="who"><span>Patient</span></div></div>
     <div class="t"><div class="row">{{box:chart-line-up}}<span class="no">09</span></div><h3>Clinic dashboard</h3><p>Patients, collections, wait times and missed follow-ups on one screen.</p><div class="who"><span>Doctor</span><span>Owner</span></div></div>
-    <div class="t dk"><div class="row">{{box:lightbulb}}<span class="no">+</span></div><h3>And more ideas</h3><p>Lab report explainer, drug allergy alerts, family profiles, Google reviews and more. See slide 14.</p><div class="who"><span>Add later</span></div></div>
+    <div class="t"><div class="row">{{box:pill}}<span class="no">10</span></div><h3>Pharmacy &amp; inventory</h3><p>Rx goes straight to the pharmacy. Batches, expiry, low stock and reorders tracked.</p><div class="who"><span>Pharmacist</span><span>Owner</span></div></div>
+    <div class="t"><div class="row">{{box:users-three}}<span class="no">11</span></div><h3>Staff management</h3><p>Roles, attendance, shifts, daily checklists, cash handover and payroll.</p><div class="who"><span>Owner</span><span>Staff</span></div></div>
+    <div class="t dk"><div class="row">{{box:lightbulb}}<span class="no">+</span></div><h3>And more ideas</h3><p>Lab report explainer, drug allergy alerts, video follow-ups, Google reviews and more. See slide 16.</p><div class="who"><span>Add later</span></div></div>
   </div>
   <div class="foot"><span>Clinic Suite · Overview</span><span class="n">03</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
 </section>
@@ -230,14 +234,15 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
     <div class="st"><div class="dot">{{i:sparkle}}</div><small>11:10 AM</small><h3>Doctor gets a brief</h3><p>Before he arrives, Dr. Anjali reads a one-screen summary of his last 6 visits.</p><span class="m">04 AI brief</span></div>
     <div class="st"><div class="dot">{{i:hourglass-medium}}</div><small>11:15 AM</small><h3>Fee checked instantly</h3><p>Reception types his number: last fee expired. Pays ₹500, valid till 5 Dec.</p><span class="m">03 Fee validity</span></div>
     <div class="st"><div class="dot">{{i:microphone}}</div><small>11:20 AM</small><h3>Speaks the Rx</h3><p>The doctor dictates. A typed prescription prints in English and Telugu.</p><span class="m">07 Voice Rx</span></div>
-    <div class="st"><div class="dot">{{i:receipt}}</div><small>11:35 AM</small><h3>Bill on WhatsApp</h3><p>Pays by UPI. Bill, prescription and fee validity land on his phone.</p><span class="m">02 Billing</span></div>
+    <div class="st"><div class="dot">{{i:receipt}}</div><small>11:35 AM</small><h3>Bill on WhatsApp</h3><p>Collects his medicines, pays by UPI. Bill and Rx land on his phone.</p><span class="m">02 Billing · 10 Pharmacy</span></div>
     <div class="st"><div class="dot">{{i:bell-ringing}}</div><small>Next 7 days</small><h3>Gets nudged</h3><p>Daily medicine reminders and a "get your HbA1c test done" message.</p><span class="m">08 WhatsApp care</span></div>
     <div class="st"><div class="dot">{{i:arrows-clockwise}}</div><small>Day 7</small><h3>Free follow-up</h3><p>Comes back with the report. The screen shows "Valid, no fee". He uploads the report himself.</p><span class="m">05 App</span></div>
   </div>
-  <div class="behind">
+  <div class="behind" style="grid-template-columns:200px repeat(4,1fr);gap:22px">
     <h3>Meanwhile, in the background<small>Nobody types anything twice. Each step above quietly updates these.</small></h3>
     <div class="b">{{box:scan}}<div><b>Old paper goes digital</b><span>His 2019 prescriptions, scanned by phone, are now part of his history.</span></div></div>
     <div class="b">{{box:folder-open}}<div><b>One record grows</b><span>Visit notes, Rx, bill and lab report all attach to the same patient file.</span></div></div>
+    <div class="b">{{box:pill}}<div><b>Pharmacy keeps count</b><span>His four medicines are dispensed by batch and taken off stock.</span></div></div>
     <div class="b">{{box:chart-line-up}}<div><b>The doctor sees the clinic</b><span>Collections, wait time and missed follow-ups update live on the dashboard.</span></div></div>
   </div>
   <div class="foot"><span>Clinic Suite · A patient's journey</span><span class="n">04</span><img src="../img/logo-wordmark-white.png" alt="Sparta Labs"></div>
@@ -890,7 +895,184 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
   <div class="foot"><span>Module 09 · Clinic dashboard</span><span class="n">13</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
 </section>
 
-<!-- ================= 14. MORE IDEAS ================= -->
+<!-- ================= 14. PHARMACY & INVENTORY ================= -->
+<section class="slide feat">
+  <div class="left">
+    <div class="mod"><span class="tag">MODULE 10</span><span class="kicker">For the pharmacy counter</span></div>
+    <h2>Pharmacy <span>&amp; inventory</span></h2>
+    <p class="lead">If the clinic dispenses medicines, the prescription walks itself to the pharmacy counter. Every strip is tracked by batch and expiry, and the reorder list writes itself.</p>
+    <ol class="how">
+      <li><span class="num">1</span><div><b>Rx arrives at the counter</b>The doctor's prescription appears the moment it is signed. Dispense and bill in one tap.</div></li>
+      <li><span class="num">2</span><div><b>Batch and expiry on every strip</b>The batch that expires first is sold first. No hunting through boxes.</div></li>
+      <li><span class="num">3</span><div><b>Low stock alerts &amp; reorder</b>A minimum level per medicine. The order list is built from last month's use.</div></li>
+      <li><span class="num">4</span><div><b>Scan the supplier's invoice</b>Snap the distributor's bill. Items, batches, expiry and MRP go straight into stock.</div></li>
+      <li><span class="num">5</span><div><b>Clinic supplies too</b>Gloves, syringes, ECG electrodes and test strips go down with each procedure.</div></li>
+      <li><span class="num">6</span><div><b>Expiry and stock reports</b>A near-expiry list to return in time, plus stock value and margin.</div></li>
+    </ol>
+    <div class="wins-t">Why it matters</div>
+    <div class="wins"><span>{{i:check-circle}}Common medicines never run out</span><span>{{i:trash}}Less expired stock</span><span>{{i:currency-inr}}Every strip accounted for</span></div>
+  </div>
+  <div class="stage">
+    <div class="browser k" style="left:36px;top:44px;width:610px;height:450px">
+      <div class="bar"><i></i><i></i><i></i><span class="url">{{i:lock-simple}}sunrise.clinic/pharmacy</span></div>
+      <div style="background:var(--k-bg);height:100%;padding:16px 18px">
+        <div class="rb"><b style="font-family:Outfit;font-size:17px">Pharmacy counter</b><span class="chip c-gold">{{i:clock}}3 prescriptions waiting</span></div>
+        <div class="kcard" data-cb="1" data-at="l" data-dx="-20" style="margin-top:12px;padding:12px 14px;display:flex;gap:12px;align-items:center">
+          <div class="av a2" style="width:40px;height:40px;font-size:13px">RK</div>
+          <div style="flex:1;font-size:11.5px"><b style="font-size:13px">Ramesh Kumar</b>, 58 M<br><span class="mut">From Room 1 · Dr. Anjali Rao · signed 11:38 AM</span></div>
+          <span class="chip c-red">{{i:warning}}Allergy: Sulfa</span>
+        </div>
+        <div class="kcard" style="margin-top:10px;overflow:hidden">
+          <table class="tbl">
+            <tr><th>Medicine</th><th>Batch · Expiry</th><th>In stock</th><th>Qty</th><th style="text-align:right">Amount</th></tr>
+            <tr><td><b>Metformin 500 mg</b></td><td>MF2611 · Aug 27</td><td>420</td><td>180</td><td style="text-align:right">₹540</td></tr>
+            <tr style="background:var(--red-w)"><td><b>Pregabalin 75 mg</b></td><td>PG0925 · Mar 27</td><td><b style="color:#A12A21">34 · low</b></td><td>30</td><td style="text-align:right">₹690</td></tr>
+            <tr><td><b>Methylcobalamin 1500</b></td><td>MC1102 · Jan 27</td><td>260</td><td>30</td><td style="text-align:right">₹285</td></tr>
+            <tr><td><b>Amoxyclav 625</b></td><td>AX0726 · Jun 27</td><td>64</td><td>10</td><td style="text-align:right">₹224</td></tr>
+          </table>
+        </div>
+        <div class="rb" data-cb="2" data-at="l" data-dx="-20" style="margin-top:12px;font-size:11px"><span class="mut" style="display:flex;gap:6px;align-items:center"><span class="ico" style="width:14px;height:14px;color:var(--k-acc)">{{i:seal-check}}</span>Earliest-expiry batch picked automatically</span><span style="font-family:Outfit;font-size:18px;font-weight:700">₹1,739</span></div>
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px"><span class="kbtn dk">{{i:receipt}}Add to consult bill</span><span class="kbtn">{{i:check-circle}}Dispense &amp; bill</span></div>
+      </div>
+    </div>
+    <div class="kcard k" data-cb="3" data-at="tr" data-dx="-8" data-dy="8" style="left:670px;top:44px;width:280px;padding:14px">
+      <div class="rb"><span class="lbl">Low stock · 5 items</span><span class="chip c-red">Reorder</span></div>
+      <div style="display:grid;gap:10px;margin-top:10px;font-size:11.5px">
+        <div><div class="rb"><b>Pregabalin 75 mg</b><span style="color:#A12A21;font-weight:700">4 left</span></div><div style="height:6px;border-radius:9px;background:var(--red-w);margin-top:4px"><div style="width:8%;height:100%;border-radius:9px;background:var(--red)"></div></div></div>
+        <div><div class="rb"><b>Glucometer strips</b><span style="color:#A12A21;font-weight:700">1 box</span></div><div style="height:6px;border-radius:9px;background:var(--red-w);margin-top:4px"><div style="width:12%;height:100%;border-radius:9px;background:var(--red)"></div></div></div>
+        <div><div class="rb"><b>Paracetamol 650</b><span style="color:#7E5F0C;font-weight:700">6 strips</span></div><div style="height:6px;border-radius:9px;background:var(--gold-w);margin-top:4px"><div style="width:24%;height:100%;border-radius:9px;background:var(--gold)"></div></div></div>
+      </div>
+      <div class="mut" style="font-size:10.5px;margin-top:10px">Order quantities suggested from the last 30 days</div>
+      <span class="kbtn" style="background:#25D366;width:100%;margin-top:8px">{{i:whatsapp-logo}}Send order to distributor</span>
+    </div>
+    <div class="kcard k" data-cb="6" data-at="tr" data-dx="-8" data-dy="8" style="left:670px;top:315px;width:280px;padding:14px">
+      <div class="rb"><span class="lbl">Expiring in 60 days</span><span class="chip c-gold">{{i:hourglass-medium}}3 items</span></div>
+      <div style="display:grid;gap:7px;margin-top:10px;font-size:11.5px">
+        <div class="rb"><b>Cefixime 200</b><span class="mut">12 strips · 15 Jan</span></div>
+        <div class="rb"><b>ORS sachets</b><span class="mut">40 · 28 Jan</span></div>
+        <div class="rb"><b>Cough syrup 100 ml</b><span class="mut">6 · 02 Feb</span></div>
+      </div>
+      <div style="margin-top:10px;border-radius:10px;background:var(--gold-w);padding:8px 10px;font-size:11px;color:#7E5F0C"><b>₹3,860</b> can go back to the distributor before expiry</div>
+    </div>
+    <div class="kcard k" data-cb="4" data-at="tl" data-dx="-6" data-dy="-6" style="left:36px;top:575px;width:300px;padding:14px">
+      <span class="aitag">{{i:scan}}Supplier invoice scanned</span>
+      <div style="font-size:12px;margin-top:8px"><b>City Medical Distributors</b> · Inv 4471</div>
+      <div class="mut" style="font-size:11px">18 items · batches, expiry and MRP read</div>
+      <div class="rb" style="margin-top:10px;border-radius:10px;background:var(--k-acc-w);padding:8px 10px;font-size:11.5px;color:#0B6E61"><b>Added to stock</b><b style="font-family:Outfit;font-size:16px">₹42,600</b></div>
+    </div>
+    <div class="kcard k" data-cb="5" data-at="tl" data-dx="-6" data-dy="-6" style="left:356px;top:575px;width:290px;padding:14px">
+      <span class="lbl">Clinic supplies used today</span>
+      <div style="display:grid;gap:6px;margin-top:9px;font-size:11.5px">
+        <div class="rb"><span>ECG electrodes</span><b>60 · for 6 ECGs</b></div>
+        <div class="rb"><span>Glucometer strips</span><b>22</b></div>
+        <div class="rb"><span>Gloves</span><b>48 pairs</b></div>
+        <div class="rb"><span>Syringes 2 ml</span><b>9</b></div>
+      </div>
+    </div>
+    <div class="kcard k" style="left:666px;top:575px;width:284px;padding:14px">
+      <span class="lbl">Pharmacy today</span>
+      <div style="font-family:Outfit;font-size:26px;font-weight:700;margin-top:4px">₹18,450</div>
+      <div class="mut" style="font-size:11px">64 bills · margin 21% · stock value ₹3.8 L</div>
+      <div style="margin-top:8px"><span class="chip c-sage">{{i:trend-up}}9% vs last Wed</span></div>
+    </div>
+  </div>
+  <div class="foot"><span>Module 10 · Pharmacy &amp; inventory</span><span class="n">14</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
+</section>
+
+<!-- ================= 15. STAFF MANAGEMENT ================= -->
+<section class="slide feat">
+  <div class="left">
+    <div class="mod"><span class="tag">MODULE 11</span><span class="kicker">For the owner &amp; team</span></div>
+    <h2>Staff <span>management</span></h2>
+    <p class="lead">Reception, nurses, the pharmacist and the lab technician on one simple system. Know who is in, who did what, and pay everyone correctly without a register.</p>
+    <ol class="how">
+      <li><span class="num">1</span><div><b>The right screen for each role</b>Reception, nurse, pharmacist, lab and doctor each see only what their job needs.</div></li>
+      <li><span class="num">2</span><div><b>Attendance by selfie at the clinic</b>Staff check in on their phone, only inside the clinic. Late marks are automatic.</div></li>
+      <li><span class="num">3</span><div><b>Shifts and leave on the phone</b>A weekly roster, swap requests, and leave approved by the doctor in one tap.</div></li>
+      <li><span class="num">4</span><div><b>Daily checklists</b>Open the clinic the same way every day: fridge temperature, sterilising, cash float.</div></li>
+      <li><span class="num">5</span><div><b>Who did what, and cash handover</b>Every bill, discount and refund carries a name. Cash is counted at shift change.</div></li>
+      <li><span class="num">6</span><div><b>Salary in one click</b>Attendance, leave and overtime become a salary sheet and payslips on WhatsApp.</div></li>
+    </ol>
+    <div class="wins-t">Why it matters</div>
+    <div class="wins"><span>{{i:users-three}}Know who is in at a glance</span><span>{{i:wallet}}No cash mismatch</span><span>{{i:timer}}Payroll in minutes</span></div>
+  </div>
+  <div class="stage">
+    <div class="browser k" style="left:36px;top:44px;width:610px;height:490px">
+      <div class="bar"><i></i><i></i><i></i><span class="url">{{i:lock-simple}}sunrise.clinic/staff</span></div>
+      <div style="background:var(--k-bg);height:100%;padding:16px 18px">
+        <div class="rb"><b style="font-family:Outfit;font-size:17px">Team today · Wed 26 Nov</b><span class="kbtn ghost" style="padding:5px 10px;font-size:11px">{{i:plus}}Add staff</span></div>
+        <div data-cb="2" data-at="l" data-dx="-20" style="display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:12px">
+          <div class="kcard" style="padding:10px 12px"><div class="lbl">On duty</div><div style="font-family:Outfit;font-size:22px;font-weight:700">4 <span class="mut" style="font-size:12px;font-weight:500">of 6</span></div></div>
+          <div class="kcard" style="padding:10px 12px"><div class="lbl">Late today</div><div style="font-family:Outfit;font-size:22px;font-weight:700;color:var(--gold)">1</div></div>
+          <div class="kcard" style="padding:10px 12px"><div class="lbl">On leave</div><div style="font-family:Outfit;font-size:22px;font-weight:700">1</div></div>
+          <div class="kcard" style="padding:10px 12px"><div class="lbl">Evening shift</div><div style="font-family:Outfit;font-size:22px;font-weight:700">2</div></div>
+        </div>
+        <div class="kcard" data-cb="1" data-at="l" data-dx="-20" style="margin-top:12px;overflow:hidden">
+          <table class="tbl">
+            <tr><th>Name</th><th>Role</th><th>Check-in</th><th>Shift</th></tr>
+            <tr><td><div style="display:flex;gap:8px;align-items:center"><div class="av a4" style="width:24px;height:24px;font-size:9px">KR</div><b>Kavya R.</b></div></td><td><span class="chip c-acc">Reception</span></td><td><span class="chip c-sage">{{i:check-circle}}8:52 AM</span></td><td class="mut">8 AM to 2 PM</td></tr>
+            <tr><td><div style="display:flex;gap:8px;align-items:center"><div class="av a3" style="width:24px;height:24px;font-size:9px">SM</div><b>Sunil M.</b></div></td><td><span class="chip c-acc">Pharmacist</span></td><td><span class="chip c-gold">{{i:clock}}9:14 · 14 min late</span></td><td class="mut">9 AM to 5 PM</td></tr>
+            <tr><td><div style="display:flex;gap:8px;align-items:center"><div class="av a6" style="width:24px;height:24px;font-size:9px">MJ</div><b>Mary J.</b></div></td><td><span class="chip c-acc">Nurse</span></td><td><span class="chip c-sage">{{i:check-circle}}8:45 AM</span></td><td class="mut">8 AM to 4 PM</td></tr>
+            <tr><td><div style="display:flex;gap:8px;align-items:center"><div class="av a5" style="width:24px;height:24px;font-size:9px">RT</div><b>Ravi T.</b></div></td><td><span class="chip c-acc">Lab technician</span></td><td><span class="chip c-blue">On leave · approved</span></td><td class="mut">-</td></tr>
+            <tr><td><div style="display:flex;gap:8px;align-items:center"><div class="av a1" style="width:24px;height:24px;font-size:9px">AK</div><b>Anitha K.</b></div></td><td><span class="chip c-acc">Reception</span></td><td class="mut">Starts 2 PM</td><td class="mut">2 PM to 8 PM</td></tr>
+            <tr><td><div style="display:flex;gap:8px;align-items:center"><div class="av a2" style="width:24px;height:24px;font-size:9px">DS</div><b>Deepa S.</b></div></td><td><span class="chip c-acc">Nurse</span></td><td class="mut">Starts 4 PM</td><td class="mut">4 PM to 9 PM</td></tr>
+          </table>
+        </div>
+      </div>
+    </div>
+    <div class="phone" style="left:676px;top:40px;transform:scale(.88);transform-origin:top left">
+      <div class="scr">
+        <div class="sbar"><span>8:52</span><span class="r">{{i:wifi-high}}</span></div>
+        <div style="padding:4px 14px">
+          <div class="mut" style="font-size:11px">Sunrise Staff app</div>
+          <div style="font-family:Outfit;font-size:19px;font-weight:700">Good morning, Kavya</div>
+          <div style="margin-top:10px;border-radius:14px;padding:12px;background:linear-gradient(140deg,#0E9C8A,#0E3A3B);color:var(--k-on-ink);display:flex;gap:10px;align-items:center">
+            <div class="av a4" style="width:40px;height:40px;border:2px solid #fff;font-size:13px">KR</div>
+            <div style="font-size:10.5px"><b style="color:#fff;font-size:13px">Checked in · 8:52 AM</b><br>Selfie matched · at the clinic</div>
+          </div>
+          <div class="rb" data-cb="4" data-at="l" data-dx="-18" style="margin-top:12px"><span class="lbl">Opening checklist</span><span class="chip c-acc">4 of 6</span></div>
+          <div style="display:grid;gap:6px;margin-top:8px;font-size:11px">
+            <div class="kcard" style="padding:7px 9px;display:flex;gap:7px;align-items:center"><span class="ico" style="width:16px;height:16px;color:var(--sage)">{{i:check-circle}}</span><span style="flex:1">Vaccine fridge 2 to 8°C</span><b>5.2°C</b></div>
+            <div class="kcard" style="padding:7px 9px;display:flex;gap:7px;align-items:center"><span class="ico" style="width:16px;height:16px;color:var(--sage)">{{i:check-circle}}</span><span style="flex:1">Instruments sterilised</span><span class="ico" style="width:14px;height:14px;color:var(--k-mut)">{{i:camera}}</span></div>
+            <div class="kcard" style="padding:7px 9px;display:flex;gap:7px;align-items:center"><span class="ico" style="width:16px;height:16px;color:var(--sage)">{{i:check-circle}}</span><span style="flex:1">Cash float counted</span><b>₹2,000</b></div>
+            <div class="kcard" style="padding:7px 9px;display:flex;gap:7px;align-items:center"><span class="ico" style="width:16px;height:16px;color:var(--sage)">{{i:check-circle}}</span><span style="flex:1">Token TV and printer on</span></div>
+            <div class="kcard" style="padding:7px 9px;display:flex;gap:7px;align-items:center;opacity:.75"><span class="ico" style="width:16px;height:16px;color:var(--k-mut)">{{i:circle}}</span><span style="flex:1">Waiting area cleaned</span></div>
+            <div class="kcard" style="padding:7px 9px;display:flex;gap:7px;align-items:center;opacity:.75"><span class="ico" style="width:16px;height:16px;color:var(--k-mut)">{{i:circle}}</span><span style="flex:1">Oxygen cylinder checked</span></div>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px"><span class="kbtn ghost" style="padding:7px 4px;font-size:10.5px">{{i:calendar-dots}}My shifts</span><span class="kbtn ghost" style="padding:7px 4px;font-size:10.5px">{{i:airplane-tilt}}Apply leave</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="kcard k" data-cb="3" data-at="tl" data-dx="-6" data-dy="-6" style="left:36px;top:565px;width:330px;padding:14px">
+      <div class="rb"><span class="lbl">Roster · this week</span><span class="mut" style="font-size:10px">M morning · E evening</span></div>
+      <div style="display:grid;grid-template-columns:62px repeat(7,1fr);gap:4px;margin-top:9px;font-size:10px;text-align:center;align-items:center">
+        <span></span><b>M</b><b>T</b><b>W</b><b>T</b><b>F</b><b>S</b><b>S</b>
+        <b style="text-align:left">Kavya</b><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-ink);color:#fff;border-radius:4px;font-style:normal">E</i><i style="background:var(--k-soft);color:var(--k-mut);border-radius:4px;font-style:normal">off</i>
+        <b style="text-align:left">Anitha</b><i style="background:var(--k-ink);color:#fff;border-radius:4px;font-style:normal">E</i><i style="background:var(--k-ink);color:#fff;border-radius:4px;font-style:normal">E</i><i style="background:var(--k-ink);color:#fff;border-radius:4px;font-style:normal">E</i><i style="background:var(--k-ink);color:#fff;border-radius:4px;font-style:normal">E</i><i style="background:var(--k-ink);color:#fff;border-radius:4px;font-style:normal">E</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-soft);color:var(--k-mut);border-radius:4px;font-style:normal">off</i>
+        <b style="text-align:left">Sunil</b><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-acc);color:#fff;border-radius:4px;font-style:normal">M</i><i style="background:var(--k-soft);color:var(--k-mut);border-radius:4px;font-style:normal">off</i>
+      </div>
+      <div style="margin-top:10px;border-radius:9px;background:var(--gold-w);padding:7px 10px;font-size:10.5px;color:#7E5F0C;display:flex;justify-content:space-between;align-items:center"><span><b>Sunil</b> asks to swap Saturday for Sunday</span><b>Approve</b></div>
+    </div>
+    <div class="kcard k" data-cb="5" data-at="tl" data-dx="-6" data-dy="-6" style="left:386px;top:565px;width:280px;padding:14px">
+      <div class="rb"><span class="lbl">Shift handover · 2:00 PM</span><span class="chip c-sage">{{i:check-circle}}Matched</span></div>
+      <div style="font-size:12px;margin-top:8px"><b>Kavya</b> → <b>Anitha</b></div>
+      <div style="display:grid;gap:5px;margin-top:8px;font-size:11.5px">
+        <div class="rb"><span class="mut">Cash expected</span><b>₹6,900</b></div>
+        <div class="rb"><span class="mut">Cash counted</span><b>₹6,900</b></div>
+        <div class="rb"><span class="mut">Bills · discounts</span><b>22 · 2 approved</b></div>
+      </div>
+    </div>
+    <div class="kcard k" data-cb="6" data-at="tr" data-dx="-8" data-dy="8" style="left:686px;top:565px;width:264px;padding:14px">
+      <span class="lbl">November payroll</span>
+      <div style="font-family:Outfit;font-size:26px;font-weight:700;margin-top:4px">₹1,86,400</div>
+      <div class="mut" style="font-size:11px">6 staff · attendance 96% · 3 hrs overtime</div>
+      <span class="kbtn" style="background:#25D366;width:100%;margin-top:10px">{{i:whatsapp-logo}}Send payslips</span>
+    </div>
+  </div>
+  <div class="foot"><span>Module 11 · Staff management</span><span class="n">15</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
+</section>
+
+<!-- ================= 16. MORE IDEAS ================= -->
 <section class="slide ov">
   <div style="position:absolute;left:64px;top:60px">
     <div class="kicker">More we can add</div>
@@ -903,14 +1085,14 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
     <div class="t"><div class="row">{{box:chat-centered-dots}}</div><h3>Ask the record</h3><p>The doctor asks a question about a patient in plain words and gets the answer with the source.</p><div class="ex">"When did we last change her thyroid dose?" Answer: 22 Nov, 25 to 50 mcg.</div></div>
     <div class="t"><div class="row">{{box:video-camera}}</div><h3>Video follow-ups</h3><p>Short paid video reviews for report reading or elders who can't travel, with the fee rule applied.</p><div class="ex">Book, pay by UPI, join from WhatsApp. No app install.</div></div>
     <div class="t"><div class="row">{{box:google-logo}}</div><h3>Google review booster</h3><p>A thank-you message after good visits asks happy patients for a review, so more people find the clinic.</p><div class="ex">Happy visits turn into reviews without anyone asking in person.</div></div>
-    <div class="t"><div class="row">{{box:package}}</div><h3>Pharmacy &amp; stock</h3><p>If you dispense medicines, stock goes down with each Rx, with expiry alerts and reorder lists.</p><div class="ex">"Pregabalin 75: 2 strips left, 1 batch expires in 20 days."</div></div>
+    <div class="t"><div class="row">{{box:files}}</div><h3>Insurance &amp; corporate billing</h3><p>Claim paperwork drafted from the visit record, and company tie-ups billed together each month.</p><div class="ex">Claim form filled from today's visit, bills and reports.</div></div>
     <div class="t"><div class="row">{{box:identification-card}}</div><h3>ABHA health ID link</h3><p>Connect with India's Ayushman Bharat Digital Mission so patients can share records across hospitals.</p><div class="ex">Scan the patient's ABHA QR to pull in their details.</div></div>
     <div class="t"><div class="row">{{box:user-list}}</div><h3>Multi-doctor &amp; branches</h3><p>Add a second doctor, a physio or a new branch. Each has their own queue, with one shared record.</p><div class="ex">Fee rules can differ per doctor or specialty.</div></div>
   </div>
-  <div class="foot"><span>Clinic Suite · More ideas</span><span class="n">14</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
+  <div class="foot"><span>Clinic Suite · More ideas</span><span class="n">16</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
 </section>
 
-<!-- ================= 15. TRUST ================= -->
+<!-- ================= 17. TRUST ================= -->
 <section class="slide tr">
   <div style="position:absolute;left:64px;top:60px">
     <div class="kicker">Safety &amp; privacy</div>
@@ -928,7 +1110,7 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
     </div>
     <div class="bx2 dk">{{box:lock-simple}}<h3>Private by design</h3><p>Built for India's Digital Personal Data Protection Act, 2023.</p>
       <div class="pts">
-        <div class="pt">{{i:key}}<div><b>Role-based access</b><span>Reception sees fees and queue, not diagnoses. Doctors see everything.</span></div></div>
+        <div class="pt">{{i:key}}<div><b>Role-based access</b><span>Reception sees fees and queue, the pharmacist sees prescriptions. Only doctors see diagnoses.</span></div></div>
         <div class="pt">{{i:handshake}}<div><b>Patient consent</b><span>Patients agree before records or WhatsApp messages are used.</span></div></div>
         <div class="pt">{{i:database}}<div><b>Encrypted, hosted in India</b><span>Data is encrypted and kept on Indian servers with daily backups.</span></div></div>
         <div class="pt">{{i:fingerprint}}<div><b>Every access logged</b><span>See who opened which record and when. Export a patient's data on request.</span></div></div>
@@ -936,35 +1118,35 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
     </div>
   </div>
   <div class="strip">{{box:cloud-check}}<div><b>Your data is yours.</b> If you ever stop using the system, you get a full export of every patient, visit, bill and file. No lock-in.</div></div>
-  <div class="foot"><span>Clinic Suite · Safety &amp; privacy</span><span class="n">15</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
+  <div class="foot"><span>Clinic Suite · Safety &amp; privacy</span><span class="n">17</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
 </section>
 
-<!-- ================= 16. ROLLOUT ================= -->
+<!-- ================= 18. ROLLOUT ================= -->
 <section class="slide ro">
   <div style="position:absolute;left:64px;top:60px">
     <div class="kicker">Getting started</div>
     <h2 style="margin-top:14px">Start with the front desk. <span>Add the clever parts next.</span></h2>
-    <p class="lead">You don't need all nine on day one. Here is a common path. Every module plugs into the ones already running, so nothing is thrown away as you grow.</p>
+    <p class="lead">You don't need all eleven on day one. Here is a common path. Every module plugs into the ones already running, so nothing is thrown away as you grow.</p>
   </div>
   <div class="phases">
     <div class="ph"><small>Phase 1 · The front desk</small><h3>Faster, cleaner reception</h3><p>The daily basics every patient notices.</p>
-      <ul><li>{{i:receipt}}Smart billing</li><li>{{i:hourglass-medium}}Fee validity tracker</li><li>{{i:scan}}Phone scan of old files</li></ul>
-      <div class="out"><b>Result:</b> no retyping, no fee confusion, history starts going digital.</div></div>
+      <ul><li>{{i:receipt}}Smart billing</li><li>{{i:hourglass-medium}}Fee validity tracker</li><li>{{i:scan}}Phone scan of old files</li><li>{{i:pill}}Pharmacy &amp; stock</li></ul>
+      <div class="out"><b>Result:</b> no retyping, no fee confusion, no medicine running out.</div></div>
     <div class="ph"><small>Phase 2 · The patient</small><h3>Connected patients</h3><p>Fewer calls, calmer waiting room, more follow-ups.</p>
       <ul><li>{{i:calendar-check}}Appointments &amp; live queue</li><li>{{i:whatsapp-logo}}WhatsApp care</li><li>{{i:device-mobile}}Patient app &amp; records</li></ul>
       <div class="out"><b>Result:</b> patients book, wait and return on their own.</div></div>
-    <div class="ph dk"><small>Phase 3 · The doctor</small><h3>AI in the consult room</h3><p>Full context and less writing for every visit.</p>
-      <ul><li>{{i:sparkle}}AI patient brief</li><li>{{i:microphone}}Voice prescription</li><li>{{i:chart-line-up}}Clinic dashboard</li></ul>
-      <div class="out"><b>Result:</b> more time with the patient, less time on paper.</div></div>
+    <div class="ph dk"><small>Phase 3 · The doctor &amp; owner</small><h3>AI in the consult room</h3><p>Full context for every visit, the whole clinic in view.</p>
+      <ul><li>{{i:sparkle}}AI patient brief</li><li>{{i:microphone}}Voice prescription</li><li>{{i:chart-line-up}}Clinic dashboard</li><li>{{i:users-three}}Staff management</li></ul>
+      <div class="out"><b>Result:</b> more time with patients, a team that runs on a system.</div></div>
   </div>
   <div class="bottom">
     <div class="bx">{{box:device-tablet}}<div><h4>Works on what you have</h4><div class="list"><span>{{i:desktop}}Your reception computer</span><span>{{i:device-tablet}}A tablet for the doctor</span><span>{{i:printer}}Your current printer</span><span>{{i:television-simple}}Any TV for tokens</span></div></div></div>
-    <div class="bx">{{box:list-checks}}<div><h4>What we need from you to begin</h4><div class="list"><span>{{i:notepad}}Services &amp; price list</span><span>{{i:hourglass-medium}}Your fee rules</span><span>{{i:paint-brush}}Logo &amp; letterhead</span><span>{{i:users-three}}Staff &amp; roles</span></div></div></div>
+    <div class="bx">{{box:list-checks}}<div><h4>What we need from you to begin</h4><div class="list"><span>{{i:notepad}}Services &amp; price list</span><span>{{i:hourglass-medium}}Your fee rules</span><span>{{i:paint-brush}}Logo &amp; letterhead</span><span>{{i:package}}Medicine stock list</span><span>{{i:users-three}}Staff &amp; roles</span></div></div></div>
   </div>
-  <div class="foot"><span>Clinic Suite · Rollout</span><span class="n">16</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
+  <div class="foot"><span>Clinic Suite · Rollout</span><span class="n">18</span><img src="../img/logo-wordmark.png" alt="Sparta Labs"></div>
 </section>
 
-<!-- ================= 17. CLOSE ================= -->
+<!-- ================= 19. CLOSE ================= -->
 <section class="slide dark cl">
   <img class="bgimg" src="../img/bg-back.jpg" alt="">
   <div class="kicker" style="position:absolute;left:72px;top:140px">Next step</div>
@@ -972,8 +1154,8 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
   <p class="sub">Everything in this deck is a starting point. We shape each screen around your services, your fee rules and the way your team already works, then build it with a dedicated team.</p>
   <div class="qs">
     <div>{{i:chat-circle-text}}Which of these would save your team the most time?</div>
-    <div>{{i:users-three}}How many patients a day, and how many doctors?</div>
-    <div>{{i:plugs-connected}}Which billing software do you use today?</div>
+    <div>{{i:users-three}}How many patients, doctors and staff each day?</div>
+    <div>{{i:plugs-connected}}Do you dispense medicines at the clinic today?</div>
     <div>{{i:calendar-dots}}Shall we start with a short pilot at the front desk?</div>
   </div>
   <div class="card">
@@ -982,7 +1164,7 @@ body{font-family:"Plus Jakarta Sans","Noto Sans Telugu",sans-serif}
     <div class="row">{{i:envelope-simple}}<div><small>EMAIL</small>hello@spartalabs.in</div></div>
     <div class="row">{{i:globe}}<div><small>WEBSITE</small>spartalabs.in</div></div>
   </div>
-  <div class="foot"><span>All screens are design samples. Patients and numbers are made up.</span><span class="n">17</span><span>spartalabs.in</span></div>
+  <div class="foot"><span>All screens are design samples. Patients and numbers are made up.</span><span class="n">19</span><span>spartalabs.in</span></div>
 </section>
 
 <script src="demo.js"></script>
