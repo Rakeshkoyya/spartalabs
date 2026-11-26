@@ -15,3 +15,6 @@ next-env.d.ts
 
 # ui-craft screenshots (design.md is tracked)
 .ui-craft/shots/
+
+# Phosphor icons, fetched with npm pack at build time (see brochure/README.md)
+brochure/source/phosphor/
