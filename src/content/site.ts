@@ -106,13 +106,14 @@ export const contact: {
   responseTime: "within one working day",
 };
 
-/** Five items maximum. Contact is the CTA, so it does not also take a nav slot. */
+/** Six items maximum (Blog added by client decision, 2026-12-27). Contact is the CTA, so it does not also take a nav slot. */
 export const nav = [
   { label: "Services", href: "/services" },
   { label: "Work", href: "/work" },
   { label: "For agencies", href: "/agencies" },
   { label: "Approach", href: "/approach" },
   { label: "About", href: "/about" },
+  { label: "Blog", href: "/blog" },
 ] as const;
 
 export const primaryCta = { label: "Book a discovery call", href: "/contact" } as const;

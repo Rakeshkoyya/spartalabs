@@ -2,7 +2,12 @@ import Link from "next/link";
 import { JsonLd } from "@/components/json-ld";
 import { siteUrl } from "@/content/site";
 
-export type Crumb = { label: string; href: string };
+export type Crumb = {
+  label: string;
+  href: string;
+  /** Full page name for structured data, when `label` is a shorter stand-in. */
+  name?: string;
+};
 
 export function Breadcrumbs({ trail }: { trail: Crumb[] }) {
   return (
@@ -11,12 +16,14 @@ export function Breadcrumbs({ trail }: { trail: Crumb[] }) {
         data={{
           "@context": "https://schema.org",
           "@type": "BreadcrumbList",
-          itemListElement: [{ label: "Home", href: "/" }, ...trail].map((crumb, index) => ({
-            "@type": "ListItem",
-            position: index + 1,
-            name: crumb.label,
-            item: `${siteUrl()}${crumb.href === "/" ? "" : crumb.href}`,
-          })),
+          itemListElement: ([{ label: "Home", href: "/" }, ...trail] as Crumb[]).map(
+            (crumb, index) => ({
+              "@type": "ListItem",
+              position: index + 1,
+              name: crumb.name ?? crumb.label,
+              item: `${siteUrl()}${crumb.href === "/" ? "" : crumb.href}`,
+            }),
+          ),
         }}
       />
       <nav aria-label="Breadcrumb">

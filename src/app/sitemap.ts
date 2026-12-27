@@ -1,6 +1,6 @@
 import type { MetadataRoute } from "next";
 import { siteUrl } from "@/content/site";
-import { insights, insightsLive } from "@/content/insights";
+import { blogPosts } from "@/content/blog";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const now = new Date();
@@ -17,7 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/faq", priority: 0.7 },
     { path: "/contact", priority: 0.8 },
     { path: "/careers", priority: 0.4 },
-    ...(insightsLive ? [{ path: "/insights", priority: 0.6 }] : []),
+    { path: "/blog", priority: 0.6 },
     { path: "/privacy", priority: 0.2 },
     { path: "/terms", priority: 0.2 },
     { path: "/cookies", priority: 0.2 },
@@ -29,12 +29,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       priority: page.priority,
     })),
-    ...(insightsLive
-      ? insights.map((post) => ({
-          url: `${origin}/insights/${post.slug}`,
-          lastModified: new Date(post.date),
-          priority: 0.5,
-        }))
-      : []),
+    ...blogPosts.map((post) => ({
+      url: `${origin}/blog/${post.slug}`,
+      priority: 0.5,
+    })),
   ];
 }
