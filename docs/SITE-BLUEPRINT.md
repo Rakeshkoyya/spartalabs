@@ -55,7 +55,7 @@
 | Approach | `/approach` | 5 stages, and what the client does in each | Trim |
 | About | `/about` | Founders, the name, beliefs | Rewrite |
 | FAQ | `/faq` | 12 answers in 2 groups | **New** |
-| Blog | `/blog`, `/blog/[slug]` | Short articles from real work | **New**, live with 6 posts |
+| Blog | `/blog`, `/blog/[slug]` | Short articles from real work | **New**, live with 8 posts |
 | Careers | `/careers` | Open roles or an open application | **New**, footer only |
 | Contact | `/contact` | One short form and direct lines | Update |
 | Privacy / Terms / Cookies | `/privacy`, `/terms`, `/cookies` | Legal | Add Cookies |
@@ -352,8 +352,8 @@ Two tabs. ★ marks the 4 questions shown on Home.
 
 - **Publishing:** add an entry to `src/content/blog.ts`; the listing, home preview, sitemap and `llms.txt` update from it.
 - **Listing card:** title · topic · one-line excerpt · reading time. No dates anywhere (client decision, 2026-12-27).
-- **Topics:** AI automation · Internal tools · Websites · Working with agencies.
-- **Article template (docs-style):** topic menu on the left → title → one-line summary → headed sections (text, bullets, numbered steps, link cards) → previous / next → CTA. "On this page" menu on the right.
+- **Topics:** Prompt engineering · AI automation · Internal tools · Websites · Working with agencies.
+- **Article template (docs-style):** the post's sections on the left → title → one-line summary → headed sections (text, bullets, numbered steps, link cards) → previous / next → CTA. Only the next post on the right. The `/blog` listing has no hero: posts start under the header (client decision, 2026-12-27).
 - **First three posts, from real work:**
   1. Why we map your workflow before writing code
   2. From spreadsheets to one system: the TrackBit story
@@ -420,7 +420,7 @@ Titles are 60 characters or fewer; descriptions are 155 or fewer.
 | Approach | How We Work — Discover, Build, Launch — Sparta Labs | Five stages, two-week sprints and a live demo every week. See exactly how a Sparta Labs project runs from discovery to support. |
 | About | About Sparta Labs — Custom Software Studio | Founded in 2025 by Salman and Rakesh. A small, disciplined team building software that fits how businesses already work. |
 | FAQ | FAQ — Sparta Labs | Cost, timelines, code ownership and white-label work: straight answers to what people ask before a discovery call. |
-| Blog | Blog — Sparta Labs | Short, practical notes on AI automation, internal tools and websites, from the projects we build. |
+| Blog | Blog — Sparta Labs | Practical guides to prompt engineering, AI automation, internal tools and websites, from the team at Sparta Labs. |
 | Careers | Careers — Sparta Labs | Build serious systems with a small, disciplined team. See open roles or send us your work. |
 | Contact | Contact Sparta Labs — Book a Discovery Call | Tell us how your business runs. We reply within one working day and book a 30-minute call if we're a fit. |
 | Cookies | Cookie Policy — Sparta Labs | Which cookies spartalabs.in uses, why, and how to control them. |

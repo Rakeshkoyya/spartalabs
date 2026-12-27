@@ -1,3 +1,8 @@
+import {
+  promptEngineeringAdvanced,
+  promptEngineeringBeginner,
+} from "@/content/blog-prompt-engineering";
+
 /**
  * Blog — docs/SITE-BLUEPRINT.md §11. Short articles from real work.
  *
@@ -8,18 +13,28 @@
  * already confirmed elsewhere in src/content/.
  */
 
-export type BlogTopic = "AI automation" | "Internal tools" | "Websites" | "Working with agencies";
+export type BlogTopic =
+  "AI automation" | "Internal tools" | "Websites" | "Working with agencies" | "Prompt engineering";
 
 export type BlogCard = { title: string; body: string; href: string };
 
-/** Every section has a heading: it becomes an entry in the "On this page" menu. */
-export type BlogSection = {
+/** The content that can sit under any heading, rendered in this order. */
+export type BlogBlock = {
   heading: string;
   paragraphs: string[];
-  /** Rendered as bullets after the paragraphs. */
+  /** Bullets. */
   points?: string[];
-  /** Rendered as a numbered list after the paragraphs. */
+  /** A numbered list. */
   steps?: string[];
+  /** Example prompts, set as typed. */
+  prompts?: { label?: string; text: string }[];
+  table?: { head: string[]; rows: string[][] };
+};
+
+/** Section headings must be unique within a post: they fill the "In this post" menu. */
+export type BlogSection = BlogBlock & {
+  /** Sub-headed parts of a long section. */
+  topics?: BlogBlock[];
   /** Link cards that close the section: pages or posts to go to next. */
   cards?: BlogCard[];
 };
@@ -35,6 +50,8 @@ export type BlogPost = {
 };
 
 export const blogPosts: BlogPost[] = [
+  promptEngineeringBeginner,
+  promptEngineeringAdvanced,
   {
     slug: "map-your-workflow-before-writing-code",
     title: "Why we map your workflow before writing code",
@@ -420,22 +437,17 @@ export const blogPosts: BlogPost[] = [
   },
 ];
 
-/** The topic menu beside every post. */
-export const postsByTopic = [...new Set(blogPosts.map((post) => post.topic))].map((topic) => ({
-  topic,
-  posts: blogPosts.filter((post) => post.topic === topic),
-}));
-
-/** The order of the topic menu, which previous and next follow. */
-const readingOrder = postsByTopic.flatMap((group) => group.posts);
-
 export function getPost(slug: string) {
   return blogPosts.find((post) => post.slug === slug);
 }
 
+/** Neighbours in listing order. The last post leads back to the first, so there is always a next. */
 export function adjacentPosts(post: BlogPost) {
-  const index = readingOrder.indexOf(post);
-  return { previous: readingOrder[index - 1], next: readingOrder[index + 1] };
+  const index = blogPosts.indexOf(post);
+  return {
+    previous: index > 0 ? blogPosts[index - 1] : undefined,
+    next: blogPosts[(index + 1) % blogPosts.length],
+  };
 }
 
 /** The anchor for a section heading, e.g. "What changed" → "what-changed". */
@@ -447,15 +459,22 @@ export function headingId(heading: string) {
     .replace(/^-|-$/g, "");
 }
 
+function blockText(block: BlogBlock): string[] {
+  return [
+    block.heading,
+    ...block.paragraphs,
+    ...(block.points ?? []),
+    ...(block.steps ?? []),
+    ...(block.prompts ?? []).map((prompt) => prompt.text),
+    ...(block.table ? [block.table.head, ...block.table.rows].flat() : []),
+  ];
+}
+
 /** Minutes at 200 words a minute, rounded up. */
 export function readingMinutes(post: BlogPost) {
   const text = post.body
-    .flatMap((section) => [
-      section.heading,
-      ...section.paragraphs,
-      ...(section.points ?? []),
-      ...(section.steps ?? []),
-    ])
+    .flatMap((section) => [section, ...(section.topics ?? [])])
+    .flatMap(blockText)
     .join(" ");
   return Math.ceil(text.split(/\s+/).length / 200);
 }

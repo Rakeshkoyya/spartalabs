@@ -2,15 +2,13 @@ import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/seo";
 import { blogPosts } from "@/content/blog";
 import { PostGrid } from "@/components/blog/post-card";
-import { Breadcrumbs } from "@/components/ui/breadcrumbs";
 import { CtaBand } from "@/components/sections/cta-band";
-import { PageHero } from "@/components/ui/page-hero";
-import { Section } from "@/components/ui/section";
+import { Container } from "@/components/ui/container";
 
 export const metadata: Metadata = pageMetadata({
   title: "Blog — Sparta Labs",
   description:
-    "Short, practical notes on AI automation, internal tools and websites, from the projects we build.",
+    "Practical guides to prompt engineering, AI automation, internal tools and websites, from the team at Sparta Labs.",
   path: "/blog",
   absoluteTitle: true,
 });
@@ -18,19 +16,11 @@ export const metadata: Metadata = pageMetadata({
 export default function BlogPage() {
   return (
     <>
-      <PageHero
-        kicker="Blog"
-        title="Notes from the work."
-        lede="Short, practical articles on AI automation, internal tools, websites and working with agencies."
-      >
-        <div className="mt-8">
-          <Breadcrumbs trail={[{ label: "Blog", href: "/blog" }]} />
-        </div>
-      </PageHero>
-
-      <Section label="All posts">
+      {/* No hero, by client decision: the posts start right under the header. */}
+      <Container className="pt-28 pb-20 lg:pt-32">
+        <h1 className="sr-only">Blog</h1>
         <PostGrid posts={blogPosts} headingLevel="h2" />
-      </Section>
+      </Container>
 
       <CtaBand />
     </>
