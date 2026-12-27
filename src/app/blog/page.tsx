@@ -10,7 +10,7 @@ import { Section } from "@/components/ui/section";
 export const metadata: Metadata = pageMetadata({
   title: "Blog — Sparta Labs",
   description:
-    "Short, practical notes on AI automation, internal tools and websites, from the projects we build.",
+    "Practical guides to prompt engineering, AI automation, internal tools and websites, from the team at Sparta Labs.",
   path: "/blog",
   absoluteTitle: true,
 });
@@ -21,7 +21,7 @@ export default function BlogPage() {
       <PageHero
         kicker="Blog"
         title="Notes from the work."
-        lede="Short, practical articles on AI automation, internal tools, websites and working with agencies."
+        lede="Practical articles on prompt engineering, AI automation, internal tools, websites and working with agencies."
       >
         <div className="mt-8">
           <Breadcrumbs trail={[{ label: "Blog", href: "/blog" }]} />

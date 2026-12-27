@@ -8,6 +8,7 @@ import {
   getPost,
   headingId,
   readingMinutes,
+  type BlogBlock,
   type BlogSection,
 } from "@/content/blog";
 import { blogPostSchema } from "@/lib/schema";
@@ -145,23 +146,13 @@ function PostSection({ section }: { section: BlogSection }) {
       <h2 id={id} className="text-h3 text-ink scroll-mt-28 font-semibold">
         {section.heading}
       </h2>
-      {section.paragraphs.map((paragraph) => (
-        <p key={paragraph}>{paragraph}</p>
+      <BlockContent block={section} />
+      {section.topics?.map((topic) => (
+        <div key={topic.heading} className="mt-4 flex flex-col gap-4">
+          <h3 className="text-ink text-lg font-semibold">{topic.heading}</h3>
+          <BlockContent block={topic} />
+        </div>
       ))}
-      {section.points ? (
-        <ul className="flex list-disc flex-col gap-2 pl-6">
-          {section.points.map((point) => (
-            <li key={point}>{point}</li>
-          ))}
-        </ul>
-      ) : null}
-      {section.steps ? (
-        <ol className="flex list-decimal flex-col gap-2 pl-6">
-          {section.steps.map((step) => (
-            <li key={step}>{step}</li>
-          ))}
-        </ol>
-      ) : null}
       {section.cards ? (
         <ul className="mt-2 grid gap-4 sm:grid-cols-2">
           {section.cards.map((card) => (
@@ -182,6 +173,65 @@ function PostSection({ section }: { section: BlogSection }) {
         </ul>
       ) : null}
     </section>
+  );
+}
+
+function BlockContent({ block }: { block: BlogBlock }) {
+  return (
+    <>
+      {block.paragraphs.map((paragraph) => (
+        <p key={paragraph}>{paragraph}</p>
+      ))}
+      {block.points ? (
+        <ul className="flex list-disc flex-col gap-2 pl-6">
+          {block.points.map((point) => (
+            <li key={point}>{point}</li>
+          ))}
+        </ul>
+      ) : null}
+      {block.steps ? (
+        <ol className="flex list-decimal flex-col gap-2 pl-6">
+          {block.steps.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
+        </ol>
+      ) : null}
+      {block.prompts?.map((prompt) => (
+        <figure key={prompt.text} className="border-hairline bg-surface rounded-xl border p-5">
+          <figcaption className="text-accent text-sm font-medium">
+            {prompt.label ?? "Example prompt"}
+          </figcaption>
+          {/* Wraps instead of scrolling: these are sentences, not code. */}
+          <p className="text-ink mt-2 text-[0.9375rem] break-words whitespace-pre-wrap">
+            {prompt.text}
+          </p>
+        </figure>
+      ))}
+      {block.table ? (
+        <table className="border-hairline w-full border-t text-left text-[0.9375rem]">
+          <thead>
+            <tr className="border-hairline-strong border-b">
+              {block.table.head.map((cell) => (
+                <th key={cell} scope="col" className="text-ink py-3 pr-4 font-semibold">
+                  {cell}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {block.table.rows.map((row) => (
+              <tr key={row[0]} className="border-hairline border-b align-top">
+                {row.map((cell) => (
+                  <td key={cell} className="py-3 pr-4">
+                    {cell}
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      ) : null}
+    </>
   );
 }
 
