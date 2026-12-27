@@ -32,17 +32,15 @@ export function OnThisPage({ anchors }: { anchors: PageAnchor[] }) {
 
   return (
     <nav aria-label="On this page">
-      <ul className="border-hairline border-l">
+      <ul className="flex flex-col gap-0.5">
         {anchors.map(({ id, label }) => (
           <li key={id}>
             <a
               href={`#${id}`}
               aria-current={id === active ? "location" : undefined}
               className={cn(
-                "-ml-px block border-l-2 py-1.5 pl-4 text-sm leading-snug transition-colors duration-200",
-                id === active
-                  ? "border-accent text-ink font-medium"
-                  : "text-muted hover:text-ink border-transparent",
+                "block rounded-lg px-3 py-2 text-sm leading-snug font-medium transition-colors duration-200",
+                id === active ? "bg-accent-wash text-accent" : "text-ink hover:text-accent",
               )}
             >
               {label}

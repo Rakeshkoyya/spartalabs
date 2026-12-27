@@ -31,7 +31,7 @@ export type BlogBlock = {
   table?: { head: string[]; rows: string[][] };
 };
 
-/** Section headings must be unique within a post: they fill the "On this page" menu. */
+/** Section headings must be unique within a post: they fill the "In this post" menu. */
 export type BlogSection = BlogBlock & {
   /** Sub-headed parts of a long section. */
   topics?: BlogBlock[];
@@ -437,22 +437,17 @@ export const blogPosts: BlogPost[] = [
   },
 ];
 
-/** The topic menu beside every post. */
-export const postsByTopic = [...new Set(blogPosts.map((post) => post.topic))].map((topic) => ({
-  topic,
-  posts: blogPosts.filter((post) => post.topic === topic),
-}));
-
-/** The order of the topic menu, which previous and next follow. */
-const readingOrder = postsByTopic.flatMap((group) => group.posts);
-
 export function getPost(slug: string) {
   return blogPosts.find((post) => post.slug === slug);
 }
 
+/** Neighbours in listing order. The last post leads back to the first, so there is always a next. */
 export function adjacentPosts(post: BlogPost) {
-  const index = readingOrder.indexOf(post);
-  return { previous: readingOrder[index - 1], next: readingOrder[index + 1] };
+  const index = blogPosts.indexOf(post);
+  return {
+    previous: index > 0 ? blogPosts[index - 1] : undefined,
+    next: blogPosts[(index + 1) % blogPosts.length],
+  };
 }
 
 /** The anchor for a section heading, e.g. "What changed" → "what-changed". */

@@ -353,7 +353,7 @@ Two tabs. ★ marks the 4 questions shown on Home.
 - **Publishing:** add an entry to `src/content/blog.ts`; the listing, home preview, sitemap and `llms.txt` update from it.
 - **Listing card:** title · topic · one-line excerpt · reading time. No dates anywhere (client decision, 2026-12-27).
 - **Topics:** Prompt engineering · AI automation · Internal tools · Websites · Working with agencies.
-- **Article template (docs-style):** topic menu on the left → title → one-line summary → headed sections (text, bullets, numbered steps, link cards) → previous / next → CTA. "On this page" menu on the right.
+- **Article template (docs-style):** the post's sections on the left → title → one-line summary → headed sections (text, bullets, numbered steps, link cards) → previous / next → CTA. Only the next post on the right. The `/blog` listing has no hero: posts start under the header (client decision, 2026-12-27).
 - **First three posts, from real work:**
   1. Why we map your workflow before writing code
   2. From spreadsheets to one system: the TrackBit story

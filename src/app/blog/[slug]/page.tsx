@@ -14,7 +14,6 @@ import {
 import { blogPostSchema } from "@/lib/schema";
 import { pageMetadata } from "@/lib/seo";
 import { OnThisPage } from "@/components/blog/on-this-page";
-import { PostMenu } from "@/components/blog/post-menu";
 import { JsonLd } from "@/components/json-ld";
 import { CtaBand } from "@/components/sections/cta-band";
 import { Breadcrumbs } from "@/components/ui/breadcrumbs";
@@ -43,9 +42,9 @@ export async function generateMetadata({
 }
 
 /**
- * Laid out like product documentation: every post on the left, the article in
- * the middle, its sections on the right. Below `lg` the two menus fold into
- * disclosures above the article.
+ * Laid out like product documentation: the post's own sections on the left,
+ * the article in the middle, the next post on the right. Below `lg` the
+ * section menu folds into a disclosure above the article.
  */
 export default async function BlogPostPage({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -60,8 +59,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       <JsonLd data={blogPostSchema(post)} />
       <Container className="grid gap-10 pt-28 pb-20 lg:grid-cols-[14rem_minmax(0,1fr)] lg:gap-12 lg:pt-32 xl:grid-cols-[14rem_minmax(0,1fr)_12.5rem]">
         <aside className="border-hairline hidden border-r pr-4 lg:block">
-          <div className="sticky top-28 max-h-[calc(100dvh-8rem)] overflow-y-auto">
-            <PostMenu current={post.slug} />
+          <div className="sticky top-28">
+            <p className="text-muted mb-2 px-3 text-sm">In this post</p>
+            <OnThisPage anchors={anchors} />
           </div>
         </aside>
 
@@ -78,13 +78,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
             {post.author} · {readingMinutes(post)} min read
           </p>
 
-          <div className="mt-8 flex flex-col gap-3 lg:hidden">
-            <Disclosure label="All posts">
-              <PostMenu current={post.slug} />
-            </Disclosure>
-          </div>
-          <div className="mt-3 lg:mt-8 xl:hidden">
-            <Disclosure label="On this page">
+          <div className="mt-8 lg:hidden">
+            <Disclosure label="In this post">
               <OnThisPage anchors={anchors} />
             </Disclosure>
           </div>
@@ -110,27 +105,34 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                 </span>
               </Link>
             ) : null}
-            {next ? (
-              <Link
-                href={`/blog/${next.slug}`}
-                className="card group flex items-center justify-end gap-4 p-5 text-right sm:col-start-2"
-              >
-                <span>
-                  <span className="text-muted block text-sm">Next</span>
-                  <span className="text-ink group-hover:text-accent font-medium transition-colors">
-                    {next.title}
-                  </span>
+            <Link
+              href={`/blog/${next.slug}`}
+              className="card group flex items-center justify-end gap-4 p-5 text-right sm:col-start-2"
+            >
+              <span>
+                <span className="text-muted block text-sm">Next</span>
+                <span className="text-ink group-hover:text-accent font-medium transition-colors">
+                  {next.title}
                 </span>
-                <ArrowRight aria-hidden className="text-muted size-4 shrink-0" />
-              </Link>
-            ) : null}
+              </span>
+              <ArrowRight aria-hidden className="text-muted size-4 shrink-0" />
+            </Link>
           </nav>
         </article>
 
         <aside className="hidden xl:block">
-          <div className="sticky top-28">
-            <OnThisPage anchors={anchors} />
-          </div>
+          <Link href={`/blog/${next.slug}`} className="card group sticky top-28 block p-5">
+            <span className="text-muted flex items-center justify-between text-sm">
+              Next blog
+              <ArrowRight
+                aria-hidden
+                className="size-4 transition-transform duration-200 group-hover:translate-x-1"
+              />
+            </span>
+            <span className="text-ink group-hover:text-accent mt-3 block leading-snug font-medium transition-colors">
+              {next.title}
+            </span>
+          </Link>
         </aside>
       </Container>
 
