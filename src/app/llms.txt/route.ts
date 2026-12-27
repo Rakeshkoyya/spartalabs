@@ -1,3 +1,4 @@
+import { blogPosts } from "@/content/blog";
 import { coreServices } from "@/content/services";
 import { faq } from "@/content/faq";
 import { industries } from "@/content/industries";
@@ -53,6 +54,10 @@ export function GET() {
     `- [About](${origin}/about)`,
     `- [FAQ](${origin}/faq)`,
     `- [Contact](${origin}/contact)`,
+    `- [Blog](${origin}/blog)`,
+    "",
+    "## Blog",
+    ...blogPosts.map((post) => `- [${post.title}](${origin}/blog/${post.slug}): ${post.summary}`),
     "",
     "## FAQ",
     ...faq.flatMap((item) => [`### ${item.question}`, item.answer, ""]),

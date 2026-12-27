@@ -1,3 +1,4 @@
+import type { BlogPost } from "@/content/blog";
 import { faq } from "@/content/faq";
 import { capabilities } from "@/content/capabilities";
 import { company, contact, site, siteUrl, social } from "@/content/site";
@@ -84,6 +85,23 @@ export function faqSchema() {
       name: item.question,
       acceptedAnswer: { "@type": "Answer", text: item.answer },
     })),
+  };
+}
+
+export function blogPostSchema(post: BlogPost) {
+  const url = `${siteUrl()}/blog/${post.slug}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "@id": `${url}#article`,
+    headline: post.title,
+    description: post.summary,
+    articleSection: post.topic,
+    image: `${siteUrl()}/og.png`,
+    author: { "@type": "Organization", name: post.author, url: siteUrl() },
+    publisher: { "@id": `${siteUrl()}/#organization` },
+    mainEntityOfPage: url,
+    inLanguage: site.locale,
   };
 }
 

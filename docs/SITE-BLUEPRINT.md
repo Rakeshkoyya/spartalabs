@@ -44,7 +44,7 @@
 
 ## 3. Sitemap and navigation
 
-**Header:** Logo · **Services · Work · For agencies · Approach · About** · [Book a discovery call]
+**Header:** Logo · **Services · Work · For agencies · Approach · About · Blog** · [Book a discovery call]
 
 | Page | URL | Job of the page | Status |
 |---|---|---|---|
@@ -55,7 +55,7 @@
 | Approach | `/approach` | 5 stages, and what the client does in each | Trim |
 | About | `/about` | Founders, the name, beliefs | Rewrite |
 | FAQ | `/faq` | 12 answers in 2 groups | **New** |
-| Insights | `/insights`, `/insights/[slug]` | Short articles from real work | **New**, hidden until 3 posts exist |
+| Blog | `/blog`, `/blog/[slug]` | Short articles from real work | **New**, live with 6 posts |
 | Careers | `/careers` | Open roles or an open application | **New**, footer only |
 | Contact | `/contact` | One short form and direct lines | Update |
 | Privacy / Terms / Cookies | `/privacy`, `/terms`, `/cookies` | Legal | Add Cookies |
@@ -65,7 +65,7 @@
 **Footer**
 - **Brand line:** Sparta Labs, *Software built around how your business actually runs.* Under it: *Small team, disciplined builds, nothing you don't need.*
 - **Services column:** AI automations · Websites and e-commerce · Internal software · Mobile apps · Support
-- **Company column:** Work · Approach · About · For agencies · FAQ · Insights · Careers
+- **Company column:** Work · Approach · About · For agencies · FAQ · Blog · Careers
 - **Contact column:** hello@spartalabs.in · +91 79939 91162 · +91 90305 95999 · `[WhatsApp]` · `[LinkedIn]` · Brochure (PDF)
 - **Legal column:** Privacy · Terms · Cookies
 - **Bottom line:** © 2025–2026 `[legal entity name]`, set above the large outline wordmark.
@@ -348,12 +348,12 @@ Two tabs. ★ marks the 4 questions shown on Home.
 
 ---
 
-## 11. Insights (new, gated)
+## 11. Blog (new; planned as "Insights", renamed 2026-12-27)
 
-- **Gate:** keep it out of the footer and sitemap until 3 real posts are published.
-- **Listing card:** title · date · topic · one-line excerpt.
+- **Publishing:** add an entry to `src/content/blog.ts`; the listing, home preview, sitemap and `llms.txt` update from it.
+- **Listing card:** title · topic · one-line excerpt · reading time. No dates anywhere (client decision, 2026-12-27).
 - **Topics:** AI automation · Internal tools · Websites · Working with agencies.
-- **Article template:** title → one-line summary → body (short sections) → author → CTA: *Tell us how your business runs.*
+- **Article template (docs-style):** topic menu on the left → title → one-line summary → headed sections (text, bullets, numbered steps, link cards) → previous / next → CTA. "On this page" menu on the right.
 - **First three posts, from real work:**
   1. Why we map your workflow before writing code
   2. From spreadsheets to one system: the TrackBit story
@@ -420,7 +420,7 @@ Titles are 60 characters or fewer; descriptions are 155 or fewer.
 | Approach | How We Work — Discover, Build, Launch — Sparta Labs | Five stages, two-week sprints and a live demo every week. See exactly how a Sparta Labs project runs from discovery to support. |
 | About | About Sparta Labs — Custom Software Studio | Founded in 2025 by Salman and Rakesh. A small, disciplined team building software that fits how businesses already work. |
 | FAQ | FAQ — Sparta Labs | Cost, timelines, code ownership and white-label work: straight answers to what people ask before a discovery call. |
-| Insights | Insights — Sparta Labs | Short, practical notes on AI automation, internal tools and websites, from the projects we build. |
+| Blog | Blog — Sparta Labs | Short, practical notes on AI automation, internal tools and websites, from the projects we build. |
 | Careers | Careers — Sparta Labs | Build serious systems with a small, disciplined team. See open roles or send us your work. |
 | Contact | Contact Sparta Labs — Book a Discovery Call | Tell us how your business runs. We reply within one working day and book a 30-minute call if we're a fit. |
 | Cookies | Cookie Policy — Sparta Labs | Which cookies spartalabs.in uses, why, and how to control them. |
@@ -443,5 +443,5 @@ Hidden until filled:
 - [ ] Typical timelines for websites and internal tools
 - [ ] Legal entity name
 - [ ] Careers email and any real open roles
-- [ ] 3 Insights posts before /insights goes live
+- [x] 3 posts before the blog goes live (6 written; client to approve the text)
 - [ ] Confirm the country list (India, US, UAE, others?)

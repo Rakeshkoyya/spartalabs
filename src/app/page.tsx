@@ -1,3 +1,4 @@
+import { BlogSection } from "@/components/sections/blog-section";
 import { CtaBand } from "@/components/sections/cta-band";
 import { FaqSection } from "@/components/sections/faq-section";
 import { Hero } from "@/components/sections/hero";
@@ -19,7 +20,7 @@ export const metadata = pageMetadata({
 
 /**
  * Hero, numbers, why us, everything we build, who we work with, what clients
- * say, questions, and the call to action.
+ * say, questions, the latest blog posts, and the call to action.
  */
 export default function HomePage() {
   return (
@@ -32,6 +33,7 @@ export default function HomePage() {
       <TwoPaths />
       <Testimonials />
       <FaqSection />
+      <BlogSection />
       <CtaBand
         showLogo
         title="Tell us how your business runs. We’ll show you what to build."

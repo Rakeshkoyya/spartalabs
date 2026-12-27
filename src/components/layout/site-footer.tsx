@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { Download } from "lucide-react";
 import { footerServices } from "@/content/services";
-import { insightsLive } from "@/content/insights";
 import { brochure, company, contact, legalNav, site, social, telHref } from "@/content/site";
 import { Container } from "@/components/ui/container";
 
@@ -13,7 +12,7 @@ const companyLinks = [
   { label: "About", href: "/about" },
   { label: "For agencies", href: "/agencies" },
   { label: "FAQ", href: "/faq" },
-  ...(insightsLive ? [{ label: "Insights", href: "/insights" }] : []),
+  { label: "Blog", href: "/blog" },
   { label: "Careers", href: "/careers" },
 ];
 
